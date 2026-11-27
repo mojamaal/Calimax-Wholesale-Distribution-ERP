@@ -14,6 +14,9 @@ credit-controlled sales, delivery management and double-entry accounting.
 
 **Designed and built by [Mohammed Jamaal Rushdi](https://github.com/mojamaal), AI Full Stack Engineer**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamaal-rushdi-54ab27282)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?logo=gmail&logoColor=white)](mailto:jamaalrushdi@gmail.com)
+
 ![Executive dashboard](docs/screenshots/dashboard.png)
 
 </div>
@@ -34,7 +37,13 @@ I like turning messy, real-world business operations into software that people c
 | **UI / UX design** | Guided workflows, live credit and stock checks, and role-specific work queues |
 | **Attention to correctness** | Stock, receivables and payables are designed to reconcile with the general ledger |
 
-**Interested in working together?** Reach me through my [GitHub profile](https://github.com/mojamaal).
+**Interested in working together? Let's talk.**
+
+| | |
+|---|---|
+| **Email** | [jamaalrushdi@gmail.com](mailto:jamaalrushdi@gmail.com) |
+| **LinkedIn** | [linkedin.com/in/jamaal-rushdi-54ab27282](https://www.linkedin.com/in/jamaal-rushdi-54ab27282) |
+| **GitHub** | [github.com/mojamaal](https://github.com/mojamaal) |
 
 ---
 
